@@ -12,7 +12,6 @@
 </head>
 <body class="bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-slate-100 min-h-screen py-10 px-4">
   <div class="max-w-2xl mx-auto">
-    <!-- Header -->
     <div class="text-center mb-8">
       <span class="inline-block px-3 py-1 text-xs font-semibold tracking-wider uppercase bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded-full mb-3">
         Vibe Coding • მომხმარებელთა კვლევა
@@ -25,116 +24,6 @@
       </p>
     </div>
 
-    <!-- Form Card -->
     <form id="surveyForm" class="bg-slate-900/80 backdrop-blur-xl border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-6">
-      
-      <!-- Q1 -->
-      <div>
-        <label class="block text-sm font-medium text-slate-200 mb-2">
-          1. რამდენად ხშირად ყიდულობთ ტანსაცმელს ონლაინ? <span class="text-rose-400">*</span>
-        </label>
-        <select name="frequency" required class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500">
-          <option value="" disabled selected>აირჩიეთ პასუხი...</option>
-          <option value="კვირაში ერთხელ ან მეტჯერ">კვირაში ერთხელ ან მეტჯერ</option>
-          <option value="თვეში 1-2-ჯერ">თვეში 1-2-ჯერ</option>
-          <option value="რამდენიმე თვეში ერთხელ">რამდენიმე თვეში ერთხელ</option>
-          <option value="იშვიათად / ვერიდები ონლაინ ყიდვას">იშვიათად / ვერიდები ონლაინ ყიდვას</option>
-        </select>
-      </div>
-
-      <!-- Q2 -->
-      <div>
-        <label class="block text-sm font-medium text-slate-200 mb-2">
-          2. როდის შეგექმნათ ბოლოს პრობლემა, რომ ვერ წარმოიდგინეთ როგორ მოგიხდებოდათ სამოსი? <span class="text-rose-400">*</span>
-        </label>
-        <input type="text" name="lastProblem" required placeholder="მაგ: გასულ კვირას ქურთუკის შეკვეთისას..."
-          class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" />
-      </div>
-
-      <!-- Q3 -->
-      <div>
-        <label class="block text-sm font-medium text-slate-200 mb-2">
-          3. რომელი არსებული გადაწყვეტა სცადეთ და რა არ მოგეწონათ? <span class="text-rose-400">*</span>
-        </label>
-        <textarea name="currentSolution" rows="2" required placeholder="მაგ: ვნახე მოდელის ფოტოები და ზომების ცხრილი, მაგრამ ჩემი აღნაგობის შესაბამისი ვერაფერი ვნახე..."
-          class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500"></textarea>
-      </div>
-
-      <!-- Q4 -->
-      <div>
-        <label class="block text-sm font-medium text-slate-200 mb-2">
-          4. ახლა როგორ აგვარებთ ამ პრობლემას და რა არის ყველაზე რთული? <span class="text-rose-400">*</span>
-        </label>
-        <textarea name="biggestChallenge" rows="2" required placeholder="მაგ: რამდენიმე ზომას ვიწერ ან საერთოდ აღარ ვყიდულობ, რადგან დაბრუნება რთულია..."
-          class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500"></textarea>
-      </div>
-
-      <!-- Q5 -->
-      <div>
-        <label class="block text-sm font-medium text-slate-200 mb-2">
-          5. რა შედეგი დაგეხმარებოდათ ყველაზე მეტად ონლაინ შერჩევისას? <span class="text-rose-400">*</span>
-        </label>
-        <select name="desiredOutcome" required class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500">
-          <option value="" disabled selected>აირჩიეთ სასურველი ფუნქცია...</option>
-          <option value="ჩემს ფოტოზე სამოსის რეალისტური მორგება (Virtual Try-On)">ჩემს ფოტოზე სამოსის რეალისტური მორგება (Virtual Try-On)</option>
-          <option value="AI სტილისტის რჩევა ფერისა და სტილის შეხამებაზე">AI სტილისტის რჩევა ფერისა და სტილის შეხამებაზე</option>
-          <option value="ორივე ერთად: ვირტუალური მორგება + AI სტილისტი">ორივე ერთად: ვირტუალური მორგება + AI სტილისტი</option>
-        </select>
-      </div>
-
-      <!-- Optional Email -->
-      <div>
-        <label class="block text-sm font-medium text-slate-300 mb-2">
-          ელფოსტა <span class="text-slate-500 text-xs">(არასავალდებულო — თუ გსურთ პროტოტიპის გატესტვა)</span>
-        </label>
-        <input type="email" name="email" placeholder="name@example.com"
-          class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" />
-      </div>
-
-      <!-- Consent -->
-      <div class="flex items-start gap-3 pt-2">
-        <input id="consent" name="consent" type="checkbox" required
-          class="mt-1 w-4 h-4 rounded border-slate-600 bg-slate-800 text-indigo-500 focus:ring-indigo-500" />
-        <label for="consent" class="text-xs text-slate-400 leading-relaxed">
-          ვეთანხმები, რომ ჩემი პასუხები გამოყენებულ იქნას ანონიმურად სასწავლო კვლევისა და FitMatch AI პროდუქტის გაუმჯობესების მიზნით. <span class="text-rose-400">*</span>
-        </label>
-      </div>
-
-      <!-- Submit Button -->
-      <button type="submit" id="submitBtn"
-        class="w-full py-3.5 px-6 bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-700 text-white font-semibold rounded-xl shadow-lg shadow-indigo-500/25 transition duration-200 flex items-center justify-center gap-2">
-        <span>პასუხის გაგზავნა</span>
-      </button>
-
-      <!-- Status Message -->
-      <div id="statusMsg" class="hidden text-center text-sm p-4 rounded-xl"></div>
-    </form>
-
-    <p class="text-center text-xs text-slate-500 mt-6">
-      FitMatch AI • სასწავლო პროექტი (Vibe Coding & AI Agent Engineering)
-    </p>
-  </div>
-
-  <script>
-    // https://script.google.com/macros/s/AKfycbxe8kQHi4CDqwWTcTDqqjLo4FOVylEVIfLmyR_cojpwqfTZ2SQkEjbALzCJBDabFHPJ/exec:
-    const SCRIPT_URL = "ჩასვი_შენი_APPS_SCRIPT_EXEC_ბმული_აქ";
-
-    const form = document.getElementById("surveyForm");
-    const submitBtn = document.getElementById("submitBtn");
-    const statusMsg = document.getElementById("statusMsg");
-
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      submitBtn.disabled = true;
-      submitBtn.innerHTML = "იგზავნება...";
-      statusMsg.classList.add("hidden");
-
-      const formData = new FormData(form);
-      const payload = {
-        frequency: formData.get("frequency"),
-        lastProblem: formData.get("lastProblem"),
-        currentSolution: formData.get("currentSolution"),
-        biggestChallenge: formData.get("biggestChallenge"),
-        desiredOutcome: formData.get("desiredOutcome"),
-        email: formData.get("email"),
-        consent: document.getElementById("consent").checked
+      <input type="hidden" name="access_key" value="16aac877-b32d-4fce-bafc-c7e52a68a858" />
+      <input type="hidden" name="

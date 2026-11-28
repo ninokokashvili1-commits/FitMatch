@@ -26,4 +26,116 @@
 
     <form id="surveyForm" class="bg-slate-900/80 backdrop-blur-xl border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-6">
       <input type="hidden" name="access_key" value="16aac877-b32d-4fce-bafc-c7e52a68a858" />
-      <input type="hidden" name="
+      <input type="hidden" name="subject" value="FitMatch AI — ახალი კვლევის პასუხი" />
+
+      <div>
+        <label class="block text-sm font-medium text-slate-200 mb-2">
+          1. რამდენად ხშირად ყიდულობთ ტანსაცმელს ონლაინ? <span class="text-rose-400">*</span>
+        </label>
+        <select name="1_სიხშირე" required class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500">
+          <option value="" disabled selected>აირჩიეთ პასუხი...</option>
+          <option value="კვირაში ერთხელ ან მეტჯერ">კვირაში ერთხელ ან მეტჯერ</option>
+          <option value="თვეში 1-2-ჯერ">თვეში 1-2-ჯერ</option>
+          <option value="რამდენიმე თვეში ერთხელ">რამდენიმე თვეში ერთხელ</option>
+          <option value="იშვიათად / ვერიდები ონლაინ ყიდვას">იშვიათად / ვერიდები ონლაინ ყიდვას</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-slate-200 mb-2">
+          2. როდის შეგექმნათ ბოლოს პრობლემა, რომ ვერ წარმოიდგინეთ როგორ მოგიხდებოდათ სამოსი? <span class="text-rose-400">*</span>
+        </label>
+        <input type="text" name="2_ბოლო_პრობლემა" required placeholder="მაგ: გასულ კვირას ქურთუკის შეკვეთისას..."
+          class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" />
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-slate-200 mb-2">
+          3. რომელი არსებული გადაწყვეტა სცადეთ და რა არ მოგეწონათ? <span class="text-rose-400">*</span>
+        </label>
+        <textarea name="3_არსებული_გადაწყვეტა" rows="2" required placeholder="მაგ: ვნახე მოდელის ფოტოები და ზომების ცხრილი, მაგრამ ჩემი აღნაგობის შესაბამისი ვერაფერი ვნახე..."
+          class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500"></textarea>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-slate-200 mb-2">
+          4. ახლა როგორ აგვარებთ ამ პრობლემას და რა არის ყველაზე რთული? <span class="text-rose-400">*</span>
+        </label>
+        <textarea name="4_მთავარი_სირთულე" rows="2" required placeholder="მაგ: რამდენიმე ზომას ვიწერ ან საერთოდ აღარ ვყიდულობ, რადგან დაბრუნება რთულია..."
+          class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500"></textarea>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-slate-200 mb-2">
+          5. რა შედეგი დაგეხმარებოდათ ყველაზე მეტად ონლაინ შერჩევისას? <span class="text-rose-400">*</span>
+        </label>
+        <select name="5_სასურველი_შედეგი" required class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500">
+          <option value="" disabled selected>აირჩიეთ სასურველი ფუნქცია...</option>
+          <option value="ჩემს ფოტოზე სამოსის რეალისტური მორგება (Virtual Try-On)">ჩემს ფოტოზე სამოსის რეალისტური მორგება (Virtual Try-On)</option>
+          <option value="AI სტილისტის რჩევა ფერისა და სტილის შეხამებაზე">AI სტილისტის რჩევა ფერისა და სტილის შეხამებაზე</option>
+          <option value="ორივე ერთად: ვირტუალური მორგება + AI სტილისტი">ორივე ერთად: ვირტუალური მორგება + AI სტილისტი</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-slate-300 mb-2">
+          ელფოსტა <span class="text-slate-500 text-xs">(არასავალდებულო — თუ გსურთ პროტოტიპის გატესტვა)</span>
+        </label>
+        <input type="email" name="6_ელფოსტა" placeholder="name@example.com"
+          class="w-full bg-slate-800/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" />
+      </div>
+
+      <div class="flex items-start gap-3 pt-2">
+        <input id="consent" name="7_თანხმობა" type="checkbox" value="დიახ" required
+          class="mt-1 w-4 h-4 rounded border-slate-600 bg-slate-800 text-indigo-500 focus:ring-indigo-500" />
+        <label for="consent" class="text-xs text-slate-400 leading-relaxed">
+          ვეთანხმები, რომ ჩემი პასუხები გამოყენებულ იქნას ანონიმურად სასწავლო კვლევისა და FitMatch AI პროდუქტის გაუმჯობესების მიზნით. <span class="text-rose-400">*</span>
+        </label>
+      </div>
+
+      <button type="submit" id="submitBtn"
+        class="w-full py-3.5 px-6 bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-700 text-white font-semibold rounded-xl shadow-lg shadow-indigo-500/25 transition duration-200 flex items-center justify-center gap-2">
+        <span>პასუხის გაგზავნა</span>
+      </button>
+
+      <div id="statusMsg" class="hidden text-center text-sm p-4 rounded-xl"></div>
+    </form>
+
+    <p class="text-center text-xs text-slate-500 mt-6">
+      FitMatch AI • სასწავლო პროექტი (Vibe Coding & AI Agent Engineering)
+    </p>
+  </div>
+
+  <script>
+    const form = document.getElementById("surveyForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const statusMsg = document.getElementById("statusMsg");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = "იგზავნება...";
+      statusMsg.classList.add("hidden");
+
+      const formData = new FormData(form);
+      const object = Object.fromEntries(formData);
+      const json = JSON.stringify(object);
+
+      try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: json
+        });
+        const result = await response.json();
+
+        if (result.success) {
+          statusMsg.className = "text-center text-sm p-4 rounded-xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-300";
+          statusMsg.textContent = "მადლობა! თქვენი პასუხი წარმატებით შეინახა.";
+          statusMsg.classList.remove("hidden");
+          form.reset();
+        } else {
+          throw new Error(result.message);
